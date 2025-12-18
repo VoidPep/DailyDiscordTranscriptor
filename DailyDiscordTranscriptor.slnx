@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DailyDiscordTranscriptor.Application/DailyDiscordTranscriptor.Application.csproj" />
+  <Project Path="DailyDiscordTranscriptor.DiscordBot/DailyDiscordTranscriptor.DiscordBot.csproj" />
+  <Project Path="DailyDiscordTranscriptor.Domain/DailyDiscordTranscriptor.Domain.csproj" />
+  <Project Path="DailyDiscordTranscriptor.Infrastructure/DailyDiscordTranscriptor.Infrastructure.csproj" />
+  <Project Path="DailyDiscordTranscriptor.Worker/DailyDiscordTranscriptor.Worker.csproj" />
+</Solution>
